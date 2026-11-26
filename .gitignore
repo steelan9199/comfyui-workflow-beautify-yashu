@@ -1,0 +1,16 @@
+# Python 缓存（py_compile / 运行脚本会生成）
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 美化脚本的产出物（跑测试时会在同目录生成，不进仓库）
+*_已美化.json
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
